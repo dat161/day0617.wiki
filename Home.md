@@ -36,7 +36,7 @@
   - [ ] ラベルの高さは labels[i].Height
 
 ## マウスが重なったら、ラベルを消す
-- [ ] マウスの座標をcposに求める
+- [x] マウスの座標をcposに求める
 - [ ] ラベルと重なったら消えるようにする
 
 
@@ -79,6 +79,9 @@ namespace day0617
 
         private void timer1_Tick(object sender, EventArgs e)
         {
+            Point cpos;
+            cpos = PointToClient(MousePosition);
+
             for (int i = 0; i < 6; i++)
             { 
                 labels[i].Left = labels[i].Left + vx[i];
