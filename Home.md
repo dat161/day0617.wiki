@@ -56,6 +56,9 @@ namespace day0617
             InitializeComponent();
             for (int i = 0; i < 5; i++)
             {
+                labels[i] = new Label();
+                labels[i].AutoSize = true;
+                labels[i].Text = "★";
             }
         }
 
