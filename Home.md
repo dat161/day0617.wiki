@@ -9,7 +9,7 @@
 - [ ] コンストラクタでラベルを生成
   - [x] 必要な回数のfor文のループ
   - [x] ラベルの作成
-  - [ ] ラベルをコントロールに追加
+  - [x] ラベルをコントロールに追加
 
 ## 乱数の利用
 - [x] 乱数用の変数randを定義
@@ -61,6 +61,7 @@ namespace day0617
                 labels[i] = new Label();
                 labels[i].AutoSize = true;
                 labels[i].Text = "★";
+                Controls.Add(labels[i]);
             }
         }
 
