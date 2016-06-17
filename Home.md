@@ -81,6 +81,7 @@ namespace day0617
         {
             Point cpos;
             cpos = PointToClient(MousePosition);
+            Text = "" + cpos.X + "," + cpos.Y;
 
             for (int i = 0; i < 6; i++)
             { 
