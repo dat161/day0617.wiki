@@ -18,7 +18,7 @@
   - vxとvyに任意の範囲の乱数を代入
 
 ## ラベルを動かす
-- [ ] タイマーの処理内で、ラベルに速度を足して動かす
+- [x] タイマーの処理内で、ラベルに速度を足して動かす
   - for文でループを作る
   - vxとvyをラベルの座標に足す
 - [ ] ラベルを画面の左右で跳ね返らせる
@@ -73,13 +73,11 @@ namespace day0617
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-          for (int i = 0; i < 6; i++)
-          { 
-               labels[i].Left = labels[i].Left + vx[i];
+            for (int i = 0; i < 6; i++)
+            { 
+                labels[i].Left = labels[i].Left + vx[i];
                 labels[i].Top = labels[i].Top + vy[i];
-          }
-
-
+            }
         }
     }
 }
