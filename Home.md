@@ -37,7 +37,7 @@
 
 ## マウスが重なったら、ラベルを消す
 - [x] マウスの座標をcposに求める
-- [ ] ラベルと重なったら消えるようにする
+- [x] ラベルと重なったら消えるようにする
 
 
 ```
@@ -65,6 +65,10 @@ namespace day0617
             InitializeComponent();
             for (int i = 0; i < 6; i++)
             {
+　　　　　　　　　　　　　　  if ((labels[i].Left <= cpos.X && labels[i].Right >= cpos.X) && (labels[i].Top <= cpos.Y && labels[i].Bottom >= cpos.Y))
+                {
+                    labels[i].Visible = false;
+                }
                 labels[i] = new Label();
                 labels[i].AutoSize = true;
                 labels[i].Left = rand.Next(0, ClientSize.Width-labels[i].Width);                
