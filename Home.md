@@ -83,7 +83,7 @@ namespace day0617
                     vx[i] = vx[i] * -1;
                     
                 }
-                else if(labels.Right > ClientSize.Width)
+                else if(labels[i].Right > ClientSize.Width)
                 {
                 vx[i] = -Math.Abs(vx[i]);
                 }
