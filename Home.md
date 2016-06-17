@@ -54,6 +54,9 @@ namespace day0617
         {
        
             InitializeComponent();
+            for (int i = 0; i < 3; i++)
+            }
+            }
         }
 
         private void timer1_Tick(object sender, EventArgs e)
