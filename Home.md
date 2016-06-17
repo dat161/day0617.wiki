@@ -87,6 +87,15 @@ namespace day0617
                 {
                 vx[i] = -Math.Abs(vx[i]);
                 }
+                if (labels[i].Top <= 0)
+                {
+                    vy[i] = vy[i] * -1;
+
+                }
+                else if (labels[i].Bottom > ClientSize.Height)
+                {
+                    vy[i] = -Math.Abs(vy[i]);
+                }
             }
         }
     }
