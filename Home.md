@@ -45,6 +45,7 @@ namespace day0617
 {
     public partial class Form1 : Form
     {
+        static Random rand = new Random();
         public Form1()
         {
             InitializeComponent();
