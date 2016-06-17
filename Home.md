@@ -78,6 +78,11 @@ namespace day0617
             { 
                 labels[i].Left = labels[i].Left + vx[i];
                 labels[i].Top = labels[i].Top + vy[i];
+                 if (labels[i].Left <= 0)
+                {
+                    vx[i] = vx[i] * -1;
+                    
+                }
             }
         }
     }
