@@ -11,7 +11,7 @@
 
 ## 乱数の利用
 - [x] 乱数用の変数randを定義
-- [ ] 速度用の配列vx、vyを定義
+- [x] 速度用の配列vx、vyを定義
 - [ ] コンストラクタ内で、速度に乱数を設定
 
 ## ラベルを動かす
@@ -46,6 +46,7 @@ namespace day0617
 {
     public partial class Form1 : Form
     {
+      int vx, vy;
       Label[] labels = new Label[6];
         static Random rand = new Random();
         public Form1()
