@@ -46,8 +46,9 @@ namespace day0617
 {
     public partial class Form1 : Form
     {
-      int vx=0, vy=0;
-      Label[] labels = new Label[6];
+        int[] vx = new int[3];
+        int[] vy = new int[3];
+        Label[] labels = new Label[6];
         static Random rand = new Random();
         public Form1()
         {
