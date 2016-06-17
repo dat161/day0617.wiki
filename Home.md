@@ -75,8 +75,8 @@ namespace day0617
         {
           for (int i = 0; i < 6; i++)
           { 
-               labels[i].Left = labels[i].Left + -vx[i];
-                labels[i].Top = labels[i].Top + -vy[i];
+               labels[i].Left = labels[i].Left + vx[i];
+                labels[i].Top = labels[i].Top + vy[i];
           }
 
 
