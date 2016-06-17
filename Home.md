@@ -45,7 +45,7 @@ namespace day0617
 {
     public partial class Form1 : Form
     {
-      Label[] labels = new Label[3];
+      Label[] labels = new Label[6];
         static Random rand = new Random();
         public Form1()
         {
