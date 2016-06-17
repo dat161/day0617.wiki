@@ -67,7 +67,8 @@ namespace day0617
             {
                 labels[i] = new Label();
                 labels[i].AutoSize = true;
-                labels[i].Left = rand.Next(0, ClientSize.Width-labels[i].Width);
+                labels[i].Left = rand.Next(0, ClientSize.Width-labels[i].Width);                
+                labels[i].Top = rand.Next(0, ClientSize.Height - labels[i].Height);
                 labels[i].Text = "★";
                 Controls.Add(labels[i]);
 
