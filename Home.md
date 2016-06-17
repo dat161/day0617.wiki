@@ -28,12 +28,12 @@
   - 画面の下端はClientSize.Height
 
 ## 初期座標を乱数にする
-- [ ] コンストラクタ内で、ラベルの初期座標を乱数で決める
+- [x] コンストラクタ内で、ラベルの初期座標を乱数で決める
   - [x] ラベルの幅は labels[i].Width
     - 範囲は、0 ～ 画面の幅-ラベルの幅
     - 画面の幅：ClientSize.Width
     - ラベルの幅：labels[i].Width
-  - [ ] ラベルの高さは labels[i].Height
+  - [x] ラベルの高さは labels[i].Height
 
 ## マウスが重なったら、ラベルを消す
 - [x] マウスの座標をcposに求める
