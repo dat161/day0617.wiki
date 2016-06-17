@@ -85,10 +85,6 @@ namespace day0617
 
             for (int i = 0; i < 6; i++)
             { 
-if ((labels[i].Left < cpos.X && labels[i].Right > cpos.X) && (labels[i].Top < cpos.Y && labels[i].Bottom > cpos.Y))
-                {
-                    labels[i].Visible = false;
-                }
                 labels[i].Left = labels[i].Left + vx[i];
                 labels[i].Top = labels[i].Top + vy[i];
                  if (labels[i].Left <= 0)
@@ -108,6 +104,14 @@ if ((labels[i].Left < cpos.X && labels[i].Right > cpos.X) && (labels[i].Top < cp
                 else if (labels[i].Bottom > ClientSize.Height)
                 {
                     vy[i] = -Math.Abs(vy[i]);
+                }
+
+                if (    (labels[i].Left < cpos.X)
+                    &&  (labels[i].Right > cpos.X)
+                    &&  (labels[i].Top < cpos.Y)
+                    &&  (labels[i].Bottom > cpos.Y))
+                {
+                    labels[i].Visible = false;
                 }
             }
         }
