@@ -63,6 +63,9 @@ namespace day0617
                 labels[i].AutoSize = true;
                 labels[i].Text = "★";
                 Controls.Add(labels[i]);
+
+                vx[i] = rand.Next(-10, 11);
+                vy[i] = rand.Next(-10, 11);
             }
         }
 
